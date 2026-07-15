@@ -1,0 +1,27 @@
+{
+  "name": "@cvia/pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "ingest": "tsx src/ingestion/ingest.ts",
+    "seed-taxonomy": "tsx src/taxonomy/seed.ts",
+    "extract": "tsx src/extraction/run.ts",
+    "aggregate": "tsx src/aggregation/run.ts",
+    "cluster-taxonomy": "tsx src/taxonomy/clustering.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.1.0",
+    "@google/genai": "^1.0.0",
+    "zod": "^3.23.0",
+    "dotenv": "^16.4.0",
+    "@cvia/data": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.16.0",
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^20.14.0"
+  }
+}

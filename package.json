@@ -1,0 +1,30 @@
+{
+  "name": "customer-voice-intelligence-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-agent system that turns raw appliance customer reviews into grounded, trend-aware, PM-facing answers",
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "generate-data": "npm run generate -w @cvia/data",
+    "download-data": "npm run download -w @cvia/data",
+    "ingest": "npm run ingest -w @cvia/pipeline",
+    "seed-taxonomy": "npm run seed-taxonomy -w @cvia/pipeline",
+    "extract": "npm run extract -w @cvia/pipeline",
+    "aggregate": "npm run aggregate -w @cvia/pipeline",
+    "cluster-taxonomy": "npm run cluster-taxonomy -w @cvia/pipeline",
+    "chat": "npm run chat -w @cvia/interface",
+    "pipeline": "npm run download-data && npm run ingest && npm run seed-taxonomy && npm run extract && npm run cluster-taxonomy && npm run aggregate",
+    "eval": "npm run eval -w @cvia/eval"
+  },
+  "workspaces": [
+    "data",
+    "pipeline",
+    "qa_agent",
+    "interface",
+    "eval"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,6 @@
+packages:
+  - "data"
+  - "pipeline"
+  - "qa_agent"
+  - "interface"
+  - "eval"

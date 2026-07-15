@@ -1,0 +1,22 @@
+{
+  "name": "@cvia/interface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "chat": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.1.0",
+    "dotenv": "^16.4.0",
+    "@cvia/qa-agent": "*",
+    "@cvia/pipeline": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.16.0",
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^20.14.0"
+  }
+}
